@@ -30,6 +30,18 @@ You need Windows, a local **Gaea 3** installation with its examples, and a clien
 
 The two files are **local configuration examples**. Setup leaves your client settings untouched. If you move the folder, rerun setup and update the paths in your client.
 
+> [!TIP]
+> ### ⚡ Or just ask your AI agent to install Gaea MCP for you
+>
+> Copy this prompt into an agent that can run commands on your Windows PC.
+>
+> ```text
+> Install Gaea MCP from https://github.com/senkatto/gaea-mcp
+> using the latest Windows release. Add it to this MCP client
+> without changing my other servers. Verify that setup finds
+> all six tools and tell me if I need to restart the client.
+> ```
+
 ## First terrain
 
 Try this prompt in a client with access to your local server.
