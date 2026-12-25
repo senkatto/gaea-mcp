@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+mcp.json
+codex.toml
+gaea-dir.txt
+*.terrain
+*.r16
+*.r32
+.env
+.vscode/
+.idea/
